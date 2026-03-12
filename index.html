@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>心理健康平台原型（小程序风格）</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar" id="topbar">
+        <div class="topbar__title" id="topbarTitle">心理健康平台</div>
+        <div class="topbar__actions" id="topbarActions"></div>
+      </header>
+
+      <main class="screen" id="screen" aria-live="polite"></main>
+
+      <nav class="tabbar" role="navigation" aria-label="主导航">
+        <a class="tabbar__item" href="#/home" data-tab="home">
+          <span class="tabbar__icon">⌂</span>
+          <span class="tabbar__label">首页</span>
+        </a>
+        <a class="tabbar__item" href="#/courses" data-tab="courses">
+          <span class="tabbar__icon">▶</span>
+          <span class="tabbar__label">课程</span>
+        </a>
+        <a class="tabbar__item" href="#/agents" data-tab="agents">
+          <span class="tabbar__icon">◎</span>
+          <span class="tabbar__label">AI分身</span>
+        </a>
+        <a class="tabbar__item" href="#/me" data-tab="me">
+          <span class="tabbar__icon">☺</span>
+          <span class="tabbar__label">我的</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal__backdrop" data-action="modal-close"></div>
+      <div class="modal__panel">
+        <div class="modal__header">
+          <div class="modal__title" id="modalTitle"></div>
+          <button class="iconbtn" type="button" aria-label="关闭" data-action="modal-close">✕</button>
+        </div>
+        <div class="modal__body" id="modalBody"></div>
+        <div class="modal__footer" id="modalFooter"></div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
